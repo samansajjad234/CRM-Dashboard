@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM Dashboard</title>
+
+    <!-- Google Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="D:\CRM dashboard project\style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <h2>CRM Dashboard</h2>
+        </div>
+
+        <ul class="menu">
+            <li class="active"><span class="material-icons">dashboard</span> Dashboard</li>
+            <li><span class="material-icons">people</span> Customers</li>
+            <li><span class="material-icons">shopping_cart</span> Orders</li>
+            <li><span class="material-icons">payments</span> Sales</li>
+            <li><span class="material-icons">description</span> Reports</li>
+            <li><span class="material-icons">calendar_month</span> Meetings</li>
+            <li><span class="material-icons">settings</span> Settings</li>
+            <li><span class="material-icons">logout</span> Logout</li>
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="header">
+
+            <button id="menuBtn">
+                <span class="material-icons">menu</span>
+            </button>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search here...">
+            </div>
+
+            <div class="header-right">
+
+                <span class="material-icons notification">
+                    notifications
+                </span>
+
+                <div class="profile">
+                    <img src="https://i.pravatar.cc/50" alt="Profile">
+                    <div>
+                        <h4>Saman Sajjad</h4>
+                        <small>Software Engineer</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Greeting -->
+
+        <section class="welcome">
+
+            <h1 id="greeting"></h1>
+
+            <p id="date"></p>
+
+        </section>
+
+        <!-- Dashboard Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+                <span class="material-icons icon blue">groups</span>
+                <h2>1,280</h2>
+                <p>Total Customers</p>
+            </div>
+
+            <div class="card">
+                <span class="material-icons icon green">attach_money</span>
+                <h2>$48,500</h2>
+                <p>Total Revenue</p>
+            </div>
+
+            <div class="card">
+                <span class="material-icons icon orange">shopping_bag</span>
+                <h2>325</h2>
+                <p>Orders</p>
+            </div>
+
+            <div class="card">
+                <span class="material-icons icon red">person_add</span>
+                <h2>85</h2>
+                <p>New Leads</p>
+            </div>
+
+        </section>
+<section class="charts">
+
+    <div class="chart-card">
+        <h2>Sales Overview</h2>
+        <canvas id="salesChart"></canvas>
+    </div>
+
+    <div class="chart-card">
+        <h2>Customer Distribution</h2>
+        <canvas id="customerChart"></canvas>
+    </div>
+
+</section>
+        <!-- Dashboard Content -->
+
+        <section class="content-grid">
+
+            <!-- Sales -->
+
+            <div class="sales">
+
+                <h2>Sales Overview</h2>
+
+                <div class="progress-box">
+
+                    <p>Monthly Sales</p>
+
+                    <div class="progress">
+
+                        <div class="progress-fill"></div>
+
+                    </div>
+
+                    <span>75%</span>
+
+                </div>
+
+                <div class="progress-box">
+
+                    <p>Project Completion</p>
+
+                    <div class="progress">
+
+                        <div class="progress-fill second"></div>
+
+                    </div>
+
+                    <span>90%</span>
+
+                </div>
+
+            </div>
+
+            <!-- Activity -->
+
+            <div class="activity">
+
+                <h2>Recent Activities</h2>
+
+                <table>
+
+                    <tr>
+
+                        <th>Client</th>
+
+                        <th>Project</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Ali Khan</td>
+
+                        <td>Website</td>
+
+                        <td><span class="completed">Completed</span></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Ahmed</td>
+
+                        <td>CRM System</td>
+
+                        <td><span class="pending">Pending</span></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Sara</td>
+
+                        <td>Portfolio</td>
+
+                        <td><span class="running">Running</span></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Usman</td>
+
+                        <td>E-Commerce</td>
+
+                        <td><span class="completed">Completed</span></td>
+
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="D:\CRM dashboard project\script.js"></script>
+
+</body>
+
+</html>
